@@ -1,0 +1,62 @@
+[
+  {
+    "id": 0,
+    "assembly_action": "Zell- und Komponentenprüfung (Prüfen)",
+    "disassembly_action": "Prüfen",
+    "note": "Sicherheitsvorkehrungen beachten; geeignete Prüfgeräte verwenden."
+  },
+  {
+    "id": 1,
+    "assembly_action": "Zellstapelung und Modulmontage (Kleben)",
+    "disassembly_action": "klebung_loesen",
+    "note": "Klebfuge lokal erwärmen und Lösungsmittel geeignet dosieren."
+  },
+  {
+    "id": 2,
+    "assembly_action": "Montage des Batterieträgers (Schrauben)",
+    "disassembly_action": "schrauben_loesen",
+    "note": "Schrauben über Kreuz lösen; Drehmomentvorgaben beachten."
+  },
+  {
+    "id": 3,
+    "assembly_action": "Integration des Thermomanagements (Dosieren)",
+    "disassembly_action": "dosiermasse_entfernen",
+    "note": "Rückstände gründlich entfernen; geeignete Werkzeuge verwenden."
+  },
+  {
+    "id": 4,
+    "assembly_action": "Einbau der Module ",
+    "disassembly_action": "Module ausbauen",
+    "note": "Reihenfolge beachten; vorsichtiges Handling der Module."
+  },
+  {
+    "id": 5,
+    "assembly_action": "Montage elektrischer Komponenten (Schrauben)",
+    "disassembly_action": "schrauben_loesen",
+    "note": "Schrauben über Kreuz lösen; Drehmomentvorgaben beachten."
+  },
+  {
+    "id": 6,
+    "assembly_action": "Batterieversiegelung (Abdichten)",
+    "disassembly_action": "dichtung_entfernen",
+    "note": "Geeignetes Werkzeug verwenden; Dichtflächen nicht beschädigen."
+  },
+  {
+    "id": 7,
+    "assembly_action": "Brandschutz (Beschichten)",
+    "disassembly_action": "entschichten",
+    "note": "Schutzmaßnahmen gegen Staub und Partikel beachten."
+  },
+  {
+    "id": 8,
+    "assembly_action": "Deckelmontage (Schrauben)",
+    "disassembly_action": "schrauben_loesen",
+    "note": "Schrauben über Kreuz lösen; Drehmomentvorgaben beachten."
+  },
+  {
+    "id": 9,
+    "assembly_action": "Korrosionsschutz (Beschichten)",
+    "disassembly_action": "entschichten",
+    "note": "Schutzmaßnahmen gegen Staub und Partikel beachten."
+  }
+]

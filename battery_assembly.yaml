@@ -1,0 +1,31 @@
+steps:
+  - id: 0
+    action: "Zell- und Komponentenprüfung (Prüfen)"
+    description: "Prüfung aller Zellen und Komponenten"
+  - id: 1
+    action: "Zellstapelung und Modulmontage (Kleben)"
+    description: "Zellen werden geklebt und zu Modulen gefügt"
+  - id: 2
+    action: "Montage des Batterieträgers (Schrauben)"
+    description: "Träger mit Schrauben gefügt"
+  - id: 3
+    action: "Integration des Thermomanagements (Dosieren)"
+    description: "Gap-Filler wird zwischen Träger und Modulen aufgetragen"
+  - id: 4
+    action: "Einbau der Module (Schrauben)"
+    description: "Vormontierte Module einsetzen und verschrauben"
+  - id: 5
+    action: "Montage elektrischer Komponenten (Schrauben)"
+    description: "Busbars, Sensoren, Leitungen, BMS"
+  - id: 6
+    action: "Batterieversiegelung (Abdichten)"
+    description: "Umlaufende Dichtnähte zur Abdichtung"
+  - id: 7
+    action: "Brandschutz (Beschichten)"
+    description: "Gehäuse mit brandhemmenden Materialien beschichten"
+  - id: 8
+    action: "Deckelmontage (Schrauben)"
+    description: "Deckel mit Träger verbinden, Schraubverbindung"
+  - id: 9
+    action: "Korrosionsschutz (Beschichten)"
+    description: "Kanten, Fugen und Schraubpunkte beschichten"

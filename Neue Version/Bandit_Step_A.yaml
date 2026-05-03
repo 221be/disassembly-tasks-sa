@@ -1,0 +1,30 @@
+steps:
+  - id: "A-1"
+    assembly_description: Diese Zeichnung dient dazu, Ihnen zu helfen, die Bauteile des Planetengetriebes anhand ihrer Bezeichnungen zu identifizieren.
+
+  - id: "A-2"
+    assembly_description: Lokalisieren Sie das Hauptdifferentialrad und eines der Sonnenräder. Tragen Sie Silikonfett auf die Basis der Abtriebswelle des Sonnenrades auf. Führen Sie das Sonnenrad durch die Mitte des Hauptdifferentialrades ein.
+
+  - id: "A-3"
+    assembly_description: Setzen Sie die vier Planetenwellen in die Bohrungen im Inneren des Hauptdifferentialrades ein.
+
+  - id: "A-4"
+    assembly_description: Geben Sie eine kleine Menge Silikonfett in die zentrale Bohrung jedes der vier Planetenräder. Schieben Sie die Planetenräder auf die Planetenwellen im Inneren des Hauptdifferentialrades.
+
+  - id: "A-5"
+    assembly_description: Tragen Sie Fett auf das verbleibende Sonnenrad und die kleine Sonnenrad-Ausrichtungswelle auf. Setzen Sie die Ausrichtungswelle in die Mitte des ersten Sonnenrades im Differential ein. Installieren Sie anschließend das verbleibende Sonnenrad auf der Ausrichtungswelle.
+
+  - id: "A-6"
+    assembly_description: Tragen Sie reichlich Silikonfett in das Innere des Hauptdifferentialrades auf. Lokalisieren Sie die Seitenabdeckplatte und beachten Sie, dass die beiden Ausrichtungsnuten unterschiedliche Größen haben. Setzen Sie die Abdeckplatte über die Sonnenradwelle auf das Hauptdifferentialrad, wobei die Nuten fluchten müssen. Befestigen Sie die Seitenabdeckplatte mit vier 2,6×8-mm Senkkopfschrauben aus der Maschinenschraubentasche.
+
+  - id: "A-7"
+    assembly_description: Finden Sie die Topwelle, den 9,5-mm Spannstift, das 22-Zähne-Stahlzahnrad und zwei 5×8×0,5-mm Teflonscheiben. Drücken Sie den Spannstift mit der abgeschrägten Seite zuerst in die Bohrung an einem Ende der Topwelle. Verwenden Sie eine Zange, um den Stift vorsichtig durch die Welle zu drücken, bis er zentriert ist. Achten Sie darauf, keine Druckspuren auf der Welle zu hinterlassen oder Beschädigungen zu verursachen. Wenn diese Baugruppe bereits werkseitig vormontiert wurde, fahren Sie mit Schritt A-9 fort.
+
+  - id: "A-8"
+    assembly_description: Schieben Sie das Topzahnrad auf die Topwelle, bis die Nut im Zahnrad über den Spannstift passt. Achten Sie darauf, dass der Spannstift nicht so weit herausragt, dass er das Zahnflankenspiel beeinträchtigt. Da das Zahnrad stramm auf die Welle passt, müssen Sie es möglicherweise über die geöffneten Backen eines Schraubstocks legen und die Welle mit einem Kunststoffhammer vorsichtig einschlagen. Verwenden Sie keinen Metallhammer, um Beschädigungen an der Welle zu vermeiden.
+
+  - id: "A-9"
+    assembly_description: Lokalisieren Sie die linke und rechte Getriebegehäusehälfte. Setzen Sie jeweils ein 5×11-mm Kugellager in die vier Lageraufnahmen des Getriebegehäuses ein. Die Kugellager befinden sich in Beutel H.
+
+  - id: "A-10"
+    assembly_description: Schieben Sie eine 5×8×0,5-mm Teflonscheibe auf jedes Ende der Topwelle. Die Scheiben befinden sich ebenfalls in Beutel H.

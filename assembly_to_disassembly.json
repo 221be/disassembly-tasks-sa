@@ -1,0 +1,156 @@
+{
+   "_meta": { "language": "de", "note": "Montage → Demontage." },
+
+  "pick_and_place": {
+    "group": "Handhaben",     
+    "disassembly": "entnehmen",                     
+    "syn": ["greifen","ablegen","einlegen","einsetzen"] 
+  },
+  "Bewegen": {
+    "group": "Handhaben",     
+    "disassembly": "Entfernen",                     
+    "syn": ["bewegen","umsetzen","abnehmen"] 
+  },
+  "stellen_positionieren": {
+    "group": "Handhaben",     
+    "disassembly": "repositionieren",               
+    "syn": ["stellen","positionieren","ausrichten","Ausrichten"] 
+  },
+  "sichern": {
+  "group": "Handhaben",     
+  "disassembly": "Lösen",                         
+  "syn": ["Sichern","Fixieren","Arretieren","Position halten"]
+  },
+
+  "zusammenstecken": { 
+    "group": "Verbinden_Formschluss", 
+    "disassembly": "trennen_abziehen",              
+    "syn": ["Stecken","zusammenfügen","Steckverbindung"] 
+  },
+  "verschrauben": { 
+    "group": "Verbinden_Formschluss", 
+    "disassembly": "schrauben_loesen",              
+    "syn": ["Schrauben","verschrauben"] 
+  },
+  "klemmen": { 
+    "group": "Verbinden_Formschluss", 
+    "disassembly": "entklemmen",                 
+    "syn": ["Klemmen","klammern","spannen","Klammern"] 
+  },
+  "verrasten": { 
+    "group": "Verbinden_Formschluss",
+    "disassembly": "Entriegeln",          
+    "syn": ["Verrasten","rasten","Schnappverbindung","clipped"] 
+  },
+
+  "vernieten": { 
+    "group": "Verbinden_Kraftschluss",
+    "disassembly": "vernietung_trennen_aufbohren",  
+    "syn": ["Nieten","blindniet setzen","vernieten"] 
+  },
+  "pressverbinden": { 
+    "group": "Verbinden_Kraftschluss",
+    "disassembly": "Auspressen",        
+    "syn": ["Pressverbindung","pressen","aufpressen","einpressen"] 
+  },
+ "verschlauchen": { 
+    "group": "Verbinden_Kraftschluss",
+    "disassembly": "schlauch_loesen_abziehen",      
+    "syn": ["Schlauch aufstecken","verschlauchen"] 
+  },
+
+  "kleben": {  
+    "group": "Verbinden_Stoffschluss",
+    "disassembly": "klebung_loesen",                
+    "syn": ["Kleben","verkleben","adhäsiv fügen"] 
+  },
+  "löten": { 
+    "group": "Verbinden_Stoffschluss",
+    "disassembly": "entloeten",                     
+    "syn": ["Löten","reflow","wellenlöten"] 
+  },
+  "schweissen": { 
+    "group": "Verbinden_Stoffschluss",
+    "disassembly": "schweissverbindung_trennen",    
+    "syn": ["Schweißen","schweißen","punktschweißen","laserschweißen"] 
+  },
+ 
+  "Prüfen": { 
+    "group": "Kontrollieren ",
+    "disassembly": "Prüfen",                       
+    "syn": ["Prüfen","Messen","Inspektion"] 
+  },
+  "Messen": { 
+    "group": "Kontrollieren ",
+    "disassembly": "Zustandsmessung",                       
+    "syn": ["messen","measure"] 
+  },
+
+  "info_lesen": {
+    "group": "Informationsaustausch",
+    "disassembly": "info_lesen",
+    "syn": ["information lesen", "lesen", "read info", "read"]
+  },
+  "info_anzeigen": {
+    "group": "Informationsaustausch",
+    "disassembly": "info_anzeigen",
+    "syn": ["Information anzeigen", "anzeigen"]
+  },
+  "info_speichern": {
+    "group": "Informationsaustausch",
+    "disassembly": "info_speichern",
+    "syn": ["Information speichern", "speichern"]
+  },
+  "steuern": {
+    "group": "Informationsaustausch",
+    "disassembly": "freigeben_reset",
+    "syn": ["steuern", "regelung"]
+  },
+
+  "dosieren": {
+    "group": "Sonderfunktionen",
+    "disassembly": "dosiermasse_entfernen",
+    "syn": ["Dosiermasse auftragen","Klebstoff dosieren", "Dosierprozess durchführen"]
+ },
+  "sprühen": {
+    "group": "Sonderfunktionen",
+    "disassembly": "abwaschen_entschichten",
+    "syn": ["aufsprühen"]
+  },
+  "markieren": {
+    "group": "Sonderfunktionen",
+    "disassembly": "markierung_entfernen",
+    "syn": ["kennzeichnen", "Label anbringen"]
+  },
+  "bestromen": {
+    "group": "Sonderfunktionen",
+    "disassembly": "entladen_spannungsfrei",
+    "syn": ["Strom anlegen", "Spannung anlegen"]
+  },
+  "beschichten": { 
+    "group": "Sonderfunktionen",
+    "disassembly": "entschichten",                  
+    "syn": ["Schutzschicht applizieren","Lackieren"] 
+  },
+  "füllen": { 
+    "group": "Sonderfunktionen",
+    "disassembly": "entleeren",                    
+    "syn": ["Füllen","befüllen","dosieren (füllen)"] 
+  },
+  "dichten": { 
+    "group": "Sonderfunktionen",
+    "disassembly": "dichtung_entfernen",            
+    "syn": ["Dichten","O-Ring einsetzen","Dichtung einsetzen"] 
+  },
+  "vergießen": {
+    "group": "Sonderfunktionen",
+    "disassembly": "verguss_entfernen",
+    "syn": ["Vergießen","Potten","Vergussmasse auftragen"]
+  },
+  "aufladen": { 
+    "group": "Sonderfunktionen",
+    "disassembly": "entladen_elektrisch",           
+    "syn": ["Laden","Akku laden" ]
+  }
+ 
+}

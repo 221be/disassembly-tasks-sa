@@ -1,0 +1,52 @@
+[
+  {
+    "id": 0,
+    "assembly_action": "Zell- und Komponentenprüfung (Prüfen)",
+    "disassembly_action": "Prüfen"
+  },
+  {
+    "id": 1,
+    "assembly_action": "Zellstapelung und Modulmontage (Kleben)",
+    "disassembly_action": "klebung_loesen"
+  },
+  {
+    "id": 2,
+    "assembly_action": "Montage des Batterieträgers (Schrauben)",
+    "disassembly_action": "schrauben_loesen"
+  },
+  {
+    "id": 3,
+    "assembly_action": "Integration des Thermomanagements (Dosieren)",
+    "disassembly_action": "dosiermasse_entfernen"
+  },
+  {
+    "id": 4,
+    "assembly_action": "Einbau der Module ",
+    "disassembly_action": "--"
+  },
+  {
+    "id": 5,
+    "assembly_action": "Montage elektrischer Komponenten (Schrauben)",
+    "disassembly_action": "schrauben_loesen"
+  },
+  {
+    "id": 6,
+    "assembly_action": "Batterieversiegelung (Abdichten)",
+    "disassembly_action": "dichtung_entfernen"
+  },
+  {
+    "id": 7,
+    "assembly_action": "Brandschutz (Beschichten)",
+    "disassembly_action": "entschichten"
+  },
+  {
+    "id": 8,
+    "assembly_action": "Deckelmontage (Schrauben)",
+    "disassembly_action": "schrauben_loesen"
+  },
+  {
+    "id": 9,
+    "assembly_action": "Korrosionsschutz (Beschichten)",
+    "disassembly_action": "entschichten"
+  }
+]

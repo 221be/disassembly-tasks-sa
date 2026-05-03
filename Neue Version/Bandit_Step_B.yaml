@@ -1,0 +1,30 @@
+steps:
+  - id: "B-1"
+    assembly_description: Finde die linken und rechten hinteren Querlenker, die hinteren Achsschenkelträger, zwei 46-mm Schraubstifte, zwei 28-mm Schraubstifte, zwei 3×12-mm Kugelschrauben, vier 5×8-mm Oilite-Buchsen und zwei 3×6-mm Metallunterlegscheiben. Entferne alle Formgrate, die noch an den Teilen vorhanden sein könnten.
+
+  - id: "B-2"
+    assembly_description: Die Querlenker sind mit L und R für links und rechts gekennzeichnet. Positioniere die Querlenker wie abgebildet an den Aufnahmen des Getriebegehäuses. Führe jeweils einen 46-mm Schraubstift durch die Lagerpunkte der Querlenker ein und ziehe sie fest, jedoch nicht so fest, dass sich die Querlenker nicht mehr frei bewegen können.
+
+  - id: "B-3"
+    assembly_description: Setze die Oilite-Buchsen in die hinteren Achsschenkelträger ein. Gib einen Tropfen 3-in-1 Öl auf jede Buchse.
+
+  - id: "B-4"
+    assembly_description: Positioniere einen Achsschenkelträger am Ende jedes Querlenkers. Beachte, dass die Achsschenkelträger zwei Lagerpunkte besitzen. Verwende den oberen Lagerpunkt. Führe einen 28-mm Schraubstift durch die Gelenkpunkte jedes Querlenkers ein. Ziehe die Schraubstifte nicht übermäßig fest. Schiebe anschließend eine 3×6-mm Unterlegscheibe über jede 3×12-mm Kugelschraube und schraube diese in das vierte Loch (von innen gezählt) jedes Querlenkers ein.
+
+  - id: "B-5"
+    assembly_description: Finde die beiden internen verzahnten Antriebswellen (Halbwellen), die beiden Achsstummel, zwei Metall-Kreuzgelenkkugeln und den Montagehebel für die Gelenke (aus Beutel A).
+
+  - id: "B-6"
+    assembly_description: Setze eine der Metall-Kreuzgelenkkugeln in eine der internen verzahnten Halbwellen ein, indem du den ersten Stift in das Kugelgelenkloch drückst.
+
+  - id: "B-7"
+    assembly_description: Verwende das Montagewerkzeug für das Kreuzgelenk, um den zweiten Stift in die Halbwelle einzusetzen. Drücke dabei nach unten und leicht nach links, um beide Seiten des Gabelgelenks gleichmäßig zu spreizen.
+
+  - id: "B-8"
+    assembly_description: Stecke einen der verbleibenden Gelenkstifte in den Achsstummel und verwende erneut das Montagewerkzeug, um den zweiten Stift einzusetzen, während du das Gabelstück leicht nach unten und links drückst. Achte darauf, beide Seiten gleichmäßig zu spreizen.
+
+  - id: "B-9"
+    assembly_description: Schiebe die externe verzahnte Halbwelle in die interne verzahnte Halbwelle. Führe anschließend eine gefettete Achsstummelwelle durch die Buchse des Achsschenkelträgers. Wiederhole den Vorgang für die andere Seite.
+
+  - id: "B-10"
+    assembly_description: Verbinde das freie Ende der oberen Querlenkerstrebe (Camber Link) mit dem Achsschenkelträger, indem du eine 3×12-mm Schulterschraube und eine 3×6-mm Unterlegscheibe verwendest. Wiederhole diesen Schritt für die andere Seite. Der Zusammenbau der hinteren Aufhängung ist damit abgeschlossen.
